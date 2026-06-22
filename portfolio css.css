@@ -1,0 +1,185 @@
+/* =========================
+   BASE STYLING
+========================= */
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 14px;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    z-index: 9999;
+}
+
+.navbar a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0;
+    background: linear-gradient(90deg, #38bdf8, #f97316);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-top: 10px;
+    color: #cbd5e1;
+}
+
+.hero p {
+    color: #94a3b8;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    max-width: 950px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #111827;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+section h2 {
+    color: #38bdf8;
+}
+
+/* =========================
+   EXPERIENCE CARDS
+========================= */
+
+.experience-card {
+    background: #0b1220;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 4px solid #38bdf8;
+    border-radius: 10px;
+}
+
+/* =========================
+   PROJECT CARDS
+========================= */
+
+.project-card {
+    background: #0b1220;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+}
+
+.skills li {
+    list-style: none;
+    padding: 8px 14px;
+    background: #1f2937;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.contact-links a {
+    padding: 10px 18px;
+    
+    transition: 0.3s;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 40px 15px;
+        padding: 20px;
+    }
+}
+
+a {
+      color: #03A6A1;
+      text-decoration: none;
+      margin-right: 15px;
+      font-size: medium;
+    }
