@@ -6,7 +6,7 @@ This website showcases my projects, technical skills, experience, and academic j
 
 ## 🌐 Live Portfolio
 
-🔗 **aleenaamir512.github.io/aleena-s-portfolio/**
+🔗  [**View My Portfolio Website**](https://aleenaamir512.github.io/aleena-s-portfolio/)
 
 ## 👩‍🎓 About Me
 
