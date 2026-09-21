@@ -118,8 +118,7 @@ My experience includes practical work and internships involving:
 ## 📫 Connect With Me
 
 You can find my **LinkedIn, GitHub, email, resume, projects, and professional experience** through my portfolio website.
-
-🌐 **Portfolio:** aleenaamir512.github.io/aleena-s-portfolio/
+ [**Portfolio**](https://aleenaamir512.github.io/aleena-s-portfolio/)
 
 ---
 
